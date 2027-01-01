@@ -1,2 +1,2 @@
-# -AMINE-AI-TRADER-PRO
+index.html 
 منصة أمين للتداول بالذكاء الاصطناعي
