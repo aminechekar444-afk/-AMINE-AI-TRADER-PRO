@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#03090d"><meta name="description" content="لوحة تحليل سوق تجريبية مستقلة لـ Pocket Option وMetaTrader 5"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><title>AMINE AI TRADER PRO</title>
+<style>
+:root{--bg:#03090d;--panel:#0a141c;--panel2:#0d1b25;--line:#203744;--green:#00ed91;--green2:#00bd78;--muted:#91a6b2;--red:#ff5968;--gold:#ffbf35;--blue:#36caff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#063b2c 0,#07151b 34%,#03090d 76%);color:#f3f8fa;font-family:Tahoma,Arial,sans-serif}.app{max-width:1180px;margin:auto;padding:14px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 2px 14px}.identity{display:flex;align-items:center;gap:12px}.logo{width:62px;height:62px;border:2px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:30px;box-shadow:0 0 24px #00ed9140}.name{font-size:clamp(16px,2.4vw,25px);font-weight:800;letter-spacing:.3px}.name em{color:var(--green);font-style:normal}.sub{color:#a7bac3;margin-top:5px;font-size:13px}.topright{display:flex;gap:8px;align-items:center}.secure,.round{border:1px solid #087d55;background:#08271e;color:#a6ffd4;border-radius:28px;padding:11px 15px;font-size:12px}.round{border-color:#30434d;background:#101b24;font-size:20px;padding:7px 12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:linear-gradient(145deg,#101d26,#081119);border:1px solid #29404b;border-radius:17px;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:75px}.stat .ico{font-size:27px}.stat small{color:#a4b5bd;display:block;font-size:12px}.stat strong{font-size:clamp(16px,2vw,22px);display:block;margin-top:4px}.green{color:var(--green)}.tabs{display:flex;overflow:auto;gap:5px;margin:12px 0;padding:5px;background:#0b141d;border:1px solid #263a46;border-radius:15px}.tabs span{white-space:nowrap;flex:1;text-align:center;padding:11px 13px;border-radius:11px;color:#c5d1d7;font-size:13px}.tabs .on{background:linear-gradient(90deg,#00d982,#00f2a0);color:#00180e;font-weight:bold}.market{display:grid;grid-template-columns:260px 1fr;gap:10px}.watch,.chartbox,.section{background:linear-gradient(145deg,#0d1b24,#08121a);border:1px solid #263e4a;border-radius:17px;padding:12px}.asset{display:flex;justify-content:space-between;align-items:center;padding:11px;border:1px solid #263c48;border-radius:12px;margin-bottom:7px;background:#08121a}.asset.active{border:2px solid var(--green);background:#073126}.asset b{font-size:13px}.asset small{display:block;color:var(--green);margin-top:4px}.coin{font-size:22px;margin-left:8px}.charthead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.charthead strong{font-size:15px}.price{color:var(--green);font-size:20px;font-weight:bold}.frames{display:flex;gap:5px}.frames span{background:#15232d;border:1px solid #2a404c;padding:7px 10px;border-radius:8px;font-size:11px}.frames .chosen{border-color:var(--green);color:var(--green);box-shadow:0 0 10px #00ed9130}canvas{width:100%;height:235px;display:block;margin-top:9px;background:#061017;border:1px solid #1e3440;border-radius:10px}.engines{margin-top:12px}.sectiontitle{display:flex;align-items:center;justify-content:space-between;margin:2px 2px 10px;font-size:16px;font-weight:bold}.enginegrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.engine{border:1px solid #27505a;background:linear-gradient(145deg,#10232a,#08131b);border-radius:12px;text-align:center;padding:12px 5px;min-height:92px}.engine .symbol{font-size:23px}.engine b{display:block;font-size:12px;margin-top:6px}.engine small{display:block;color:var(--green);font-size:10px;margin-top:5px}.signalrow{display:grid;grid-template-columns:1.55fr 1fr;gap:10px;margin-top:10px}.signal{border:2px solid var(--green);background:linear-gradient(120deg,#063522,#071a1a);border-radius:17px;padding:15px;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;box-shadow:0 0 18px #00ed9120}.signal h3{margin:0 0 9px;font-size:14px;color:#b8d5c9}.call{font-size:clamp(22px,4vw,34px);font-weight:bold;color:var(--green)}.signal p{font-size:12px;color:#c2d5ce;margin:7px 0}.meter{height:9px;background:#1a3030;border-radius:10px;overflow:hidden;margin-top:10px}.meter i{display:block;width:0;height:100%;background:var(--green)}.waiting{border-right:1px solid #2b6650;padding-right:12px;text-align:center}.waiting strong{font-size:24px;display:block;margin:10px 0}.reasons{background:#0b1720;border:1px solid #314653;border-radius:15px;padding:14px}.reasons h3{margin:0 0 10px;font-size:14px}.reasons p{font-size:12px;margin:9px 0;color:#d4e0e5}.good{color:var(--green)}.warn{color:var(--gold)}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:10px}.quick div{background:#101b25;border:1px solid #2a414d;border-radius:12px;padding:14px 8px;text-align:center;font-size:12px;color:#dce7eb}.quick b{display:block;font-size:21px;margin-bottom:7px}.bottom{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px;padding:10px;background:#0a131c;border:1px solid #263b47;border-radius:16px}.bottom div{text-align:center;color:#b8c8d0;font-size:12px;padding:8px}.bottom b{display:block;font-size:20px;color:var(--green);margin-bottom:5px}.note{font-size:11px;line-height:1.8;color:#f0d99c;background:#2a2111;border-right:3px solid var(--gold);padding:10px;border-radius:8px;margin-top:10px}.muted{color:var(--muted);font-size:11px}
+@media(max-width:700px){.app{padding:9px}.logo{width:48px;height:48px}.secure{padding:8px;font-size:10px}.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stat{padding:9px;min-height:68px;display:block;text-align:center}.stat .ico{font-size:19px}.stat strong{font-size:13px}.stat small{font-size:10px}.market{grid-template-columns:1fr}.watch{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}.asset{margin:0;padding:8px}.enginegrid{grid-template-columns:repeat(3,1fr)}.signalrow{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}.bottom{grid-template-columns:repeat(5,1fr);gap:0}.bottom div{font-size:10px;padding:5px 1px}.bottom b{font-size:17px}.frames span{padding:6px 7px}.signal{grid-template-columns:1fr 1fr}}
+
+button{font-family:inherit;cursor:pointer;color:inherit}
+.execute-wrap{margin-top:12px;text-align:center}
+.execute-order{width:100%;max-width:520px;border:1px solid #00f2a0;border-radius:14px;padding:16px 18px;background:linear-gradient(100deg,#00a967,#00e58a);color:#00180e;font-size:18px;font-weight:900;box-shadow:0 0 22px #00ed9140}
+.execute-order:active{transform:scale(.99)}
+.execute-order:disabled{opacity:.55;cursor:not-allowed}
+.execute-hint{font-size:11px;color:#a8bbc3;line-height:1.8;margin:7px 0 0}
+.tabs button{white-space:nowrap;flex:1;text-align:center;padding:11px 13px;border:0;border-radius:11px;background:transparent;color:#c5d1d7;font-size:13px}
+.tabs button.on{background:linear-gradient(90deg,#00d982,#00f2a0);color:#00180e;font-weight:bold}
+.asset{width:100%;font-family:inherit;color:inherit;text-align:right;cursor:pointer}
+.frames button{background:#15232d;border:1px solid #2a404c;padding:7px 10px;border-radius:8px;font-size:11px;color:#dce7eb;cursor:pointer}
+.frames button.chosen{border-color:var(--green);color:var(--green);box-shadow:0 0 10px #00ed9130}
+.engine{width:100%;color:inherit;cursor:pointer}
+.quick button,.bottom button{background:#101b25;border:1px solid #2a414d;border-radius:12px;padding:14px 8px;text-align:center;font-size:12px;color:#dce7eb;cursor:pointer}
+.quick button b,.bottom button b{display:block;font-size:21px;color:var(--green);margin-bottom:7px}
+.round{cursor:pointer}
+#appModal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:18px;z-index:99}
+#appModal.show{display:flex}
+#appModal .modalbox{max-width:480px;width:100%;background:#0d1b24;border:1px solid #00bd78;border-radius:16px;padding:18px;box-shadow:0 10px 40px #0009}
+#appModal h2{font-size:18px;margin:0 0 12px;color:var(--green)}
+#appModal p{font-size:13px;line-height:1.9;color:#d5e1e6}
+#appModal button{background:#073522;border:1px solid #00bd78;border-radius:9px;padding:10px 18px;color:#baffdc}
+@media(max-width:700px){.quick button{padding:14px 8px}.frames button{padding:6px 7px}}
+
+.trade-settings{margin-top:12px}.trade-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.trade-fields label{font-size:12px;color:#a9bdc5;display:flex;flex-direction:column;gap:7px}.trade-fields input,.trade-fields select{background:#07131b;border:1px solid #31505c;color:#f2f8fa;border-radius:10px;padding:12px;font:inherit;min-width:0}.journal-btn{margin-top:10px;border:1px solid #2d7057;background:#0c2a20;color:#b7ffdc;border-radius:10px;padding:11px 14px;width:100%}.trade-ticket{margin-top:12px;padding:16px;background:#0b1c22;border:1px solid #00bd78;border-radius:16px}.trade-ticket h2{font-size:17px;color:var(--green);margin:0 0 12px}.ticket-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ticket-grid>div{padding:10px;background:#101f28;border:1px solid #2b424b;border-radius:10px}.ticket-grid small{display:block;color:#9fb2ba;margin-bottom:6px}.ticket-grid b{font-size:13px}.ticket-grid .buy{color:#00ed91}.ticket-grid .sell{color:#ff6977}.ticket-warning{font-size:12px;line-height:1.8;color:#ffdb91;background:#302512;padding:10px;border-radius:9px}.ticket-check{display:flex;gap:8px;align-items:center;font-size:12px;margin:12px 0}.ticket-actions{display:flex;gap:8px}.ticket-actions button{flex:1;border:1px solid #00bd78;background:#073522;color:#c4ffe0;border-radius:9px;padding:11px}.journal-list{max-height:50vh;overflow:auto}.journal-item{padding:10px 0;border-bottom:1px solid #29404b;font-size:12px;line-height:1.8}.journal-item b{color:var(--green)}
+@media(max-width:700px){.trade-fields{grid-template-columns:1fr}.ticket-grid{grid-template-columns:1fr 1fr}}
+
+#advancedControls select,#advancedControls input{background:#07131b;border:1px solid #31505c;color:#f2f8fa;border-radius:10px;padding:12px;font:inherit;min-width:0}
+#advancedControls .ticket-actions button{flex:1;border:1px solid #00bd78;background:#073522;color:#c4ffe0;border-radius:9px;padding:11px}
+#advancedControls .ticket-actions button:disabled{opacity:.5}
+</style></head>
+<body><main class="app">
+<header class="top"><div class="identity"><div class="logo">↗</div><div><div class="name">AMINE AI TRADER <em>PRO</em></div><div class="sub">الذكاء الاصطناعي في خدمة التداول</div></div></div><div class="topright"><span class="secure">🛡️ وضع تجريبي</span><button class="round" type="button" data-panel="الإعدادات">⚙</button></div></header>
+<section class="stats">
+<div class="stat"><span class="ico">🏆</span><div><small>أداء النظام التجريبي</small><strong class="green">قيد الاختبار</strong></div><span class="green">↗</span></div>
+<div class="stat"><span class="ico">💼</span><div><small>الرصيد الحالي</small><strong>غير مربوط</strong></div><span class="green">●</span></div>
+<div class="stat"><span class="ico">📅</span><div><small>صفقات اليوم</small><strong>0</strong></div><span class="green">▮▮</span></div>
+</section>
+<nav class="tabs"><button class="on" type="button" data-tab="الرئيسية">⌂ الرئيسية</button><button type="button" data-tab="تحليل السوق">▥ تحليل السوق</button><button type="button" data-tab="محركات الذكاء">♧ محركات الذكاء</button><button type="button" data-tab="ماسح الفرص">⌕ ماسح الفرص</button><button type="button" data-panel="المزيد">••• المزيد</button></nav>
+<section class="market">
+<div class="watch">
+<button class="asset active" type="button" data-symbol="BTCUSDT" data-label="BTC/USDT"><div><b>🟠 BTC/USDT</b><small>بيانات السوق</small></div>›</button>
+<button class="asset" type="button" data-symbol="EURUSD" data-label="EUR/USD"><div><b>🇪🇺 EUR/USD</b><small>مصدر غير مربوط</small></div>›</button>
+<button class="asset" type="button" data-symbol="GBPJPY" data-label="GBP/JPY"><div><b>🇬🇧 GBP/JPY</b><small>مصدر غير مربوط</small></div>›</button>
+<button class="asset" type="button" data-symbol="ETHUSDT" data-label="ETH/USDT"><div><b>💠 ETH/USDT</b><small>بيانات السوق</small></div>›</button>
+</div>
+<div class="chartbox"><div class="charthead"><div><strong id="pairtitle">BTC/USDT</strong><div class="price" id="price">جارٍ التحميل…</div></div><div class="frames"><button type="button" data-interval="1m">1m</button><button class="chosen" type="button" data-interval="5m">5m</button><button type="button" data-interval="15m">15m</button><button type="button" data-interval="1h">1h</button><button type="button" data-interval="1d">1D</button></div></div><canvas id="chart" width="900" height="300"></canvas><div class="muted" id="marketstatus">جارٍ الاتصال ببيانات Binance العامة…</div></div>
+</section>
+
+<section class="section" style="margin-top:12px">
+  <div class="sectiontitle"><span>⏱️ اختيار مدة الصفقة</span><span class="muted">من 3 ثوانٍ إلى 24 ساعة</span></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <label style="display:block;color:#a8bac3;font-size:12px">اختيار سريع
+      <select id="durationPreset" style="display:block;width:100%;margin-top:7px;padding:13px;border-radius:11px;background:#07131b;color:#effaf5;border:1px solid #2b4652;font:inherit">
+        <option value="3">3 ثوانٍ</option><option value="5">5 ثوانٍ</option><option value="10">10 ثوانٍ</option><option value="15">15 ثانية</option><option value="30">30 ثانية</option><option value="60">دقيقة واحدة</option><option value="300" selected>5 دقائق</option><option value="900">15 دقيقة</option><option value="1800">30 دقيقة</option><option value="3600">ساعة واحدة</option><option value="14400">4 ساعات</option><option value="43200">12 ساعة</option><option value="86400">24 ساعة</option>
+      </select>
+    </label>
+    <label style="display:block;color:#a8bac3;font-size:12px">أو أدخل المدة بالثواني
+      <input id="durationCustom" type="number" min="3" max="86400" value="300" style="display:block;width:100%;margin-top:7px;padding:13px;border-radius:11px;background:#07131b;color:#effaf5;border:1px solid #2b4652;font:inherit">
+    </label>
+  </div>
+  <div id="durationSummary" class="green" style="margin-top:11px;font-weight:bold;font-size:13px">المدة المختارة: 5 دقائق</div>
+  <div class="muted" style="margin-top:6px">هذا اختيار للمدة المطلوبة؛ توفر مدد التنفيذ الفعلية يعتمد على الأداة والمنصة ومصدر الأسعار.</div>
+</section>
+
+<section class="engines"><div class="sectiontitle"><span>🧠 محركات التحليل (12 محركاً)</span><span class="muted">قراءات مؤشرات فنية — ليست محركات AI مستقلة</span></div><div class="enginegrid" id="enginegrid">
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🧭</div><b>الاتجاه EMA</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">📈</div><b>RSI</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">〰️</div><b>MACD</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🎯</div><b>Bollinger</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">📊</div><b>حجم التداول</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🚀</div><b>الاختراق</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🕯️</div><b>الشموع</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🧱</div><b>الدعم والمقاومة</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">⚡</div><b>الزخم ROC</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🛡️</div><b>تقلبات ATR</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">⚖️</div><b>VWAP تقريبي</b><small>بانتظار البيانات</small></button>
+<button type="button" class="engine" data-panel="تفاصيل محرك التحليل"><div class="symbol">🏗️</div><b>هيكل السوق</b><small>بانتظار البيانات</small></button>
+</div></section>
+<section class="signalrow">
+<div class="signal"><div><h3>إشارة التداول</h3><div class="call" id="signalcall">بانتظار البيانات</div><p id="signaldesc">لن نصدر قراراً قبل اكتمال المحركات.</p><div class="meter"><i id="signalbar"></i></div></div><div class="waiting"><h3>حالة التحليل</h3><strong id="agreecount">0 / 12</strong><p id="agreehint">شرط الإشارة: اتفاق 6 محركات على الأقل</p></div></div>
+<div class="reasons"><h3>💡 أسباب القرار</h3><p class="good" id="reason1">✓ انتظار بيانات كافية</p><p class="good" id="reason2">✓ فحص المحركات الاثني عشر</p><p class="warn" id="reason3">⚠️ لا توجد توصية تداول حالياً</p><p class="muted">لا يتم عرض نسبة ربح متوقعة قبل الاختبار الإحصائي.</p></div>
+</section>
+<section class="section trade-settings" id="tradeSettings">
+ <div class="sectiontitle">⚙️ إعدادات الصفقة</div>
+ <div class="trade-fields">
+  <label>المنصة
+   <select id="tradePlatform"><option value="pocket">Pocket Option — مستقل</option><option value="mt5">MetaTrader 5 — مستقل</option></select>
+  </label>
+  <label id="amountLabel">مبلغ الصفقة التجريبي (Pocket Option)
+   <input id="tradeAmount" type="number" min="0.01" step="0.01" value="10">
+  </label>
+  <label id="lotLabel" style="display:none">حجم العقد (MT5)
+   <input id="tradeLot" type="number" min="0.01" step="0.01" value="0.01">
+  </label>
+  <label id="slLabel" style="display:none">وقف الخسارة — سعر (MT5)
+   <input id="tradeSL" type="number" min="0" step="0.00001" placeholder="أدخل السعر">
+  </label>
+  <label id="tpLabel" style="display:none">جني الأرباح — سعر (MT5)
+   <input id="tradeTP" type="number" min="0" step="0.00001" placeholder="أدخل السعر">
+  </label>
+ </div>
+ <div id="platformInfo" class="note">Pocket Option: عرض إشارة CALL/PUT وسجل مستقل. لا يوجد اتصال تنفيذ مباشر مفعّل.</div>
+ <button type="button" id="showJournal" class="journal-btn">📒 عرض سجل Pocket Option التجريبي</button>
+</section>
+
+<section class="section" id="advancedControls" style="margin-top:12px">
+ <div class="sectiontitle"><span>🧠 إعدادات الذكاء وإدارة المخاطر</span><span class="muted">إعدادات محلية تجريبية</span></div>
+ <div class="trade-fields">
+  <label>طريقة اختيار الاستراتيجيات<select id="strategyMode"><option value="smart">التحليل الفني الحالي — تجريبي</option><option value="manual">اختيار يدوي — نفس المحركات المتاحة</option></select></label>
+  <label>عدد المحركات المطلوب اتفاقها<select id="minVotes"><option value="6">6 من 12</option><option value="7">7 من 12</option><option value="8">8 من 12</option><option value="9">9 من 12</option><option value="10">10 من 12</option></select></label>
+  <label>حد الخسارة اليومي التجريبي (%)<input id="dailyLossLimit" type="number" min="1" max="100" value="3"></label>
+  <label>حد المخاطرة للصفقة (%)<input id="tradeRiskLimit" type="number" min="0.1" max="10" step="0.1" value="1"></label>
+ </div>
+ <div class="ticket-actions" style="margin-top:10px"><button type="button" id="saveRiskSettings">حفظ الإعدادات</button><button type="button" id="emergencyStop" style="border-color:#ff5968;color:#ffd9de;background:#35121a">⛔ إيقاف التحليل والتنبيهات</button></div>
+ <p id="riskStatus" class="muted">الحماية المحلية لا تتحكم في حساب الوسيط ولا توقف صفقات خارج هذا التطبيق.</p>
+</section>
+<section class="section" id="signalDetails" style="margin-top:12px">
+ <div class="sectiontitle">🔎 تفسير الإشارة ومصدر البيانات</div>
+ <div class="ticket-grid"><div><small>مصدر السعر</small><b>Binance Spot API العام</b></div><div><small>نوع التحليل</small><b>مؤشرات فنية حسابية</b></div><div><small>الأخبار الاقتصادية</small><b>غير متصلة حالياً</b></div><div><small>Order Flow / سيولة دفتر الأوامر</small><b>غير متاح في هذا الإصدار</b></div></div>
+ <p class="muted" id="marketRegime" style="margin-top:10px">حالة السوق: بانتظار البيانات.</p>
+ <p class="muted">لا يتم احتساب الأخبار أو SMC أو ICT أو موجات إليوت كأصوات تحليلية قبل توفر بيانات وتنفيذ واختبار موثوق. لا يوجد تعلم آلي مدرّب أو توقع مضمون في هذه النسخة.</p>
+</section>
+
+<div id="tradeTicket" class="trade-ticket" style="display:none"></div>
+<section class="execute-wrap">
+  <button type="button" id="executeOrder" class="execute-order">▶ مراجعة الصفقة</button>
+  <p class="execute-hint" id="executeHint">اضغط بعد ظهور إشارة شراء أو بيع لمراجعة الأمر قبل تنفيذه يدوياً على منصتك.</p>
+</section>
+<section class="quick"><button type="button" data-panel="سجل الصفقات والإحصائيات"><b>▥</b>سجل الصفقات والإحصائيات</button><button type="button" data-panel="الأخبار والأحداث"><b>▤</b>الأخبار والأحداث</button><button type="button" data-panel="إدارة رأس المال والمخاطر"><b>⬡</b>إدارة رأس المال والمخاطر</button><button type="button" data-panel="الإعدادات والخيارات"><b>⚙</b>الإعدادات والخيارات</button></section>
+<section class="bottom"><button type="button" data-panel="التقارير"><b>▥</b>التقارير</button><button type="button" data-panel="التنبيهات"><b>♧</b>التنبيهات</button><button type="button" data-panel="مساعد AI"><b>🤖</b>مساعد AI</button><button type="button" data-panel="التطوير"><b>♛</b>التطوير</button><button type="button" data-panel="المزيد"><b>◷</b>المزيد</button></section>
+<div class="note">مصدر الأسعار الحالي: Binance Spot للعملات الرقمية فقط. أسعار الفوركس/MT5 وPocket Option غير متصلة. المحركات مؤشرات فنية أولية وليست ذكاءً اصطناعياً مستقلاً، ولا توجد أوامر حقيقية في هذه النسخة.</div>
+</main>
+<div id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modalbox"><h2 id="modalTitle"></h2><p id="modalText"></p><button type="button" id="modalClose">إغلاق</button></div>
+</div>
+<script>
+const cv=document.getElementById('chart'),ctx=cv.getContext('2d');let candles=[];
+let selectedSymbol='BTCUSDT', selectedLabel='BTC/USDT', selectedInterval='5m';
+const modal=document.getElementById('appModal');
+function showPanel(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=body;modal.classList.add('show')}
+document.getElementById('modalClose').addEventListener('click',()=>modal.classList.remove('show'));
+document.getElementById('showJournal').addEventListener('click',()=>{
+ const rows=getJournal();
+ const body=rows.length?'<div class="journal-list">'+rows.map(x=>`<div class="journal-item"><b>${x.symbol} · ${x.side}</b><br>${x.time} · ${x.interval} · ${durationLabel(x.duration)}<br>المبلغ: ${Number(x.amount).toFixed(2)} · ${x.platform}<br>${x.status}</div>`).join('')+'</div>':'لا توجد صفقات تجريبية مسجلة بعد.';
+ showPanel('سجل '+platformName()+' التجريبي',body);
+ document.getElementById('modalText').innerHTML=body;
+});
+
+function activePlatform(){return document.getElementById('tradePlatform').value}
+function journalKey(){return activePlatform()==='mt5'?'amine_ai_trader_mt5_journal_v1':'amine_ai_trader_pocket_journal_v1'}
+function platformName(){return activePlatform()==='mt5'?'MetaTrader 5':'Pocket Option'}
+function getJournal(){try{return JSON.parse(localStorage.getItem(journalKey())||'[]')}catch(e){return []}}
+function saveJournal(rows){localStorage.setItem(journalKey(),JSON.stringify(rows.slice(0,100)))}
+function renderPlatformSignal(){const el=document.getElementById('signalcall');if(!el)return;const direction=el.dataset.direction||'WAIT';if(direction==='WAIT')return;el.textContent=activePlatform()==='mt5'?(direction==='BUY'?'شراء BUY':'بيع SELL'):(direction==='BUY'?'CALL — صعود':'PUT — هبوط');}
+function updatePlatformUI(){const mt=activePlatform()==='mt5';renderPlatformSignal();document.getElementById('amountLabel').style.display=mt?'none':'flex';['lotLabel','slLabel','tpLabel'].forEach(id=>document.getElementById(id).style.display=mt?'flex':'none');document.getElementById('platformInfo').textContent=mt?'MT5: إعدادات حجم العقد ووقف الخسارة وجني الأرباح وسجل مستقل. الاتصال بحساب MT5 غير مفعّل في هذه النسخة؛ لا يتم إرسال أوامر.':'Pocket Option: إشارات CALL/PUT ومدة انتهاء الصفقة وسجل مستقل. الاتصال والتنفيذ المباشر غير مفعّلين؛ نفّذ يدوياً داخل المنصة.';document.getElementById('showJournal').textContent='📒 عرض سجل '+platformName()+' التجريبي';document.getElementById('executeOrder').textContent=mt?'▶ مراجعة أمر MT5':'▶ مراجعة صفقة Pocket Option'}
+document.getElementById('tradePlatform').addEventListener('change',updatePlatformUI);updatePlatformUI();
+function openTradeTicket(){
+ const signalEl=document.getElementById('signalcall');
+ const call=signalEl.dataset.direction||'WAIT';
+ const desc=document.getElementById('signaldesc').textContent.trim();
+ if(call!=='BUY'&&call!=='SELL'){
+   showPanel('لا توجد إشارة صالحة','حالة التحليل: '+call+'. '+desc+' لن نجهز بطاقة صفقة عند غياب إشارة مستوفية للشروط.');return;
+ }
+ const amount=Number(document.getElementById('tradeAmount')?.value||10);
+ const platform=platformName();
+ const mt5=activePlatform()==='mt5';
+ const displaySide=mt5?(call==='BUY'?'BUY':'SELL'):(call==='BUY'?'CALL':'PUT');
+ const lot=Number(document.getElementById('tradeLot')?.value||0.01),sl=Number(document.getElementById('tradeSL')?.value||0),tp=Number(document.getElementById('tradeTP')?.value||0);
+ const duration=Number(custom.value||preset.value);
+ if(!Number.isFinite(duration)||duration<3||duration>86400){showPanel('مدة غير صحيحة','اختر مدة بين 3 ثوانٍ و24 ساعة.');return;}
+ if(mt5&&(!Number.isFinite(lot)||lot<=0)){showPanel('حجم عقد غير صحيح','أدخل حجم عقد أكبر من صفر.');return;}
+ if(!mt5&&(!Number.isFinite(amount)||amount<=0)){showPanel('مبلغ غير صحيح','أدخل مبلغاً تجريبياً أكبر من صفر.');return;}
+ const ticket=document.getElementById('tradeTicket');
+ ticket.innerHTML=`<h2>مراجعة الصفقة قبل التنفيذ</h2>
+ <div class="ticket-grid"><div><small>الأصل</small><b>${selectedLabel}</b></div><div><small>إشارة ${platform}</small><b class="${call==='BUY'?'buy':'sell'}">${displaySide}</b></div><div><small>الإطار الزمني</small><b>${selectedInterval}</b></div><div><small>مدة الصفقة</small><b>${durationLabel(duration)}</b></div><div><small>${mt5?'حجم العقد':'المبلغ المقترح'}</small><b>${mt5?lot.toFixed(2)+' lot':amount.toFixed(2)+' (وحدة نقدية)'}</b></div><div><small>المنصة المختارة</small><b>${platform}</b></div>${mt5?`<div><small>وقف الخسارة</small><b>${sl||'غير محدد'}</b></div><div><small>جني الأرباح</small><b>${tp||'غير محدد'}</b></div>`:''}</div>
+ <p class="ticket-warning">هذه بطاقة مراجعة وتسجيل تجريبي فقط. لا يوجد اتصال بحساب الوسيط، ولن تُرسل أي صفقة حقيقية. تحقق من إعدادات المخاطر قبل أي تنفيذ يدوي.</p>
+ <label class="ticket-check"><input id="ticketAck" type="checkbox"> أفهم أن هذا تسجيل تجريبي وليس تنفيذاً لدى الوسيط.</label>
+ <div class="ticket-actions"><button type="button" id="ticketSave">حفظ في سجل التجارب</button><button type="button" id="ticketCancel">إلغاء</button></div>`;
+ ticket.style.display='block';
+ document.getElementById('ticketSave').onclick=()=>{
+  if(!document.getElementById('ticketAck').checked){showPanel('يرجى تأكيد الفهم','ضع علامة على مربع الإقرار بأن العملية تجريبية فقط.');return;}
+  const rows=getJournal();rows.unshift({id:Date.now(),time:new Date().toLocaleString('ar'),symbol:selectedLabel,side:displaySide,interval:selectedInterval,duration,amount,lot:mt5?lot:null,sl:mt5?sl:null,tp:mt5?tp:null,platform,status:'تجريبية - لم تُرسل للوسيط'});saveJournal(rows);
+  ticket.style.display='none';showPanel('تم تسجيل الصفقة التجريبية',`أُضيفت إلى سجل ${platform} المستقل على هذا الجهاز. لم يتم إرسال أمر تداول حقيقي.`);
+ };
+ document.getElementById('ticketCancel').onclick=()=>ticket.style.display='none';
+ ticket.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.getElementById('executeOrder').addEventListener('click',async()=>{
+ const b=document.getElementById('executeOrder'), hint=document.getElementById('executeHint');
+ b.disabled=true;b.textContent='⏳ جارٍ تحديث التحليل...';hint.textContent='يتم تحديث بيانات السوق قبل مراجعة الإشارة.';
+ try{await load();}catch(e){}
+ b.disabled=false;b.textContent='▶ مراجعة الصفقة';
+ openTradeTicket();
+});
+
+
+let emergencyPaused=false;
+function loadRiskSettings(){try{const x=JSON.parse(localStorage.getItem('amine_risk_settings_v1')||'{}');if(x.mode)document.getElementById('strategyMode').value=x.mode;if(x.votes)document.getElementById('minVotes').value=String(x.votes);if(x.daily)document.getElementById('dailyLossLimit').value=x.daily;if(x.risk)document.getElementById('tradeRiskLimit').value=x.risk;}catch(e){}}
+loadRiskSettings();
+document.getElementById('saveRiskSettings').addEventListener('click',()=>{const daily=Number(document.getElementById('dailyLossLimit').value),risk=Number(document.getElementById('tradeRiskLimit').value),votes=Number(document.getElementById('minVotes').value);if(!(daily>=1&&daily<=100&&risk>=.1&&risk<=10)){showPanel('قيمة غير صحيحة','حد الخسارة يجب أن يكون بين 1 و100%، وحد مخاطرة الصفقة بين 0.1 و10%.');return;}localStorage.setItem('amine_risk_settings_v1',JSON.stringify({mode:document.getElementById('strategyMode').value,votes,daily,risk}));showPanel('تم حفظ الإعدادات','حُفظت الإعدادات على هذا الجهاز فقط. لا تُرسل إلى حساب وسيط ولا تنفذ أوامر.');if(candles.length)analyze();});
+document.getElementById('emergencyStop').addEventListener('click',()=>{emergencyPaused=!emergencyPaused;const b=document.getElementById('emergencyStop'),sig=document.getElementById('signalcall');b.textContent=emergencyPaused?'▶ استئناف التحليل':'⛔ إيقاف التحليل والتنبيهات';document.getElementById('riskStatus').textContent=emergencyPaused?'الإيقاف المحلي مفعل: تم حجب الإشارات في هذه الواجهة.':'تم استئناف التحليل المحلي.';if(emergencyPaused){sig.dataset.direction='WAIT';sig.textContent='متوقف يدوياً';document.getElementById('signaldesc').textContent='الإيقاف المحلي مفعل؛ لا توجد إشارة.';}else if(candles.length)analyze();});
+function downloadJournal(){const all=['pocket','mt5'].flatMap(k=>{let a=[];try{a=JSON.parse(localStorage.getItem(k==='mt5'?'amine_ai_trader_mt5_journal_v1':'amine_ai_trader_pocket_journal_v1')||'[]')}catch(e){}return a.map(x=>({...x,platform:k==='mt5'?'MetaTrader 5':'Pocket Option'}))});if(!all.length){showPanel('لا توجد بيانات','سجل الصفقات التجريبية فارغ.');return;}const cols=['time','platform','symbol','side','interval','duration','amount','lot','sl','tp','status'];const csv='\ufeff'+[cols.join(','),...all.map(x=>cols.map(k=>'"'+String(x[k]??'').replaceAll('"','""')+'"').join(','))].join('\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='AMINE_AI_TRADER_PRO_journal.csv';a.click();URL.revokeObjectURL(url);}
+function requestAlerts(){if(!('Notification'in window)){showPanel('التنبيهات غير مدعومة','المتصفح الحالي لا يدعم إشعارات الويب.');return;}Notification.requestPermission().then(v=>showPanel('حالة التنبيهات',v==='granted'?'تم السماح بإشعارات المتصفح. يلزم استضافة HTTPS، ولا توجد خدمة تنبيه خلفية في هذه النسخة.':'لم يتم منح إذن الإشعارات.'));}
+document.querySelectorAll('[data-panel]').forEach(el=>{el.addEventListener('click',()=>{const t=el.dataset.panel; if(t.includes('سجل')||t.includes('التقارير')){downloadJournal();return;} if(t.includes('تنبيه')){requestAlerts();return;} if(t.includes('مخاطر')){document.getElementById('advancedControls').scrollIntoView({behavior:'smooth'});return;} if(t.includes('إعدادات')){document.getElementById('advancedControls').scrollIntoView({behavior:'smooth'});return;} if(t.includes('محرك')){document.getElementById('enginegrid').scrollIntoView({behavior:'smooth'});return;} if(t.includes('أخبار')){showPanel('الأخبار الاقتصادية','مصدر الأخبار غير مربوط بعد؛ لن نعرض أخباراً أو أحداثاً غير متحققة. يلزم ربط مزود أخبار اقتصادي موثوق وخدمة خلفية.');return;} if(t.includes('AI')){showPanel('مساعد AMINE AI','أسماء المحركات تمثل وحدات تحليل مخططاً لها. لا يوجد نموذج تعلم آلي مدرّب أو خدمة ذكاء اصطناعي خلفية متصلة في هذه النسخة.');return;} showPanel(t,'هذا القسم يحتاج خدمة خلفية أو مزود بيانات موثوقاً قبل تفعيله. لم نضع بيانات تجريبية على أنها نتائج حقيقية.');});});
+
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+
+document.querySelectorAll('[data-tab]').forEach(el=>el.addEventListener('click',()=>{
+ document.querySelectorAll('[data-tab]').forEach(x=>x.classList.remove('on'));el.classList.add('on');
+ const target=el.dataset.tab;
+ const map={'الرئيسية':'.stats','تحليل السوق':'.market','محركات الذكاء':'.engines','ماسح الفرص':'.signalrow'};
+ const node=document.querySelector(map[target]);if(node)node.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+document.querySelectorAll('[data-interval]').forEach(el=>el.addEventListener('click',()=>{
+ selectedInterval=el.dataset.interval;document.querySelectorAll('[data-interval]').forEach(x=>x.classList.toggle('chosen',x===el));load();
+}));
+document.querySelectorAll('[data-symbol]').forEach(el=>el.addEventListener('click',()=>{
+ selectedSymbol=el.dataset.symbol;selectedLabel=el.dataset.label;
+ document.querySelectorAll('[data-symbol]').forEach(x=>x.classList.toggle('active',x===el));
+ document.getElementById('pairtitle').textContent=selectedLabel;load();
+}));
+function draw(){let w=cv.width,h=cv.height;ctx.clearRect(0,0,w,h);ctx.strokeStyle='#18303b';for(let i=1;i<6;i++){ctx.beginPath();ctx.moveTo(0,i*h/6);ctx.lineTo(w,i*h/6);ctx.stroke()}if(!candles.length)return;let mx=Math.max(...candles.map(x=>x.h)),mn=Math.min(...candles.map(x=>x.l)),pad=(mx-mn)*.12||1;mx+=pad;mn-=pad;let y=v=>h-12-(v-mn)/(mx-mn)*(h-24),step=w/candles.length,cw=Math.max(3,step*.6);candles.forEach((d,i)=>{let x=i*step+step/2,col=d.c>=d.o?'#00e995':'#ff5968';ctx.strokeStyle=col;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y(d.h));ctx.lineTo(x,y(d.l));ctx.stroke();let a=y(Math.max(d.o,d.c)),b=y(Math.min(d.o,d.c));ctx.fillRect(x-cw/2,a,cw,Math.max(2,b-a))})}
+async function load(){try{let r=await fetch('https://data-api.binance.vision/api/v3/klines?symbol='+selectedSymbol+'&interval='+selectedInterval+'&limit=70');if(!r.ok)throw Error();let a=await r.json();candles=a.map(k=>({o:+k[1],h:+k[2],l:+k[3],c:+k[4],v:+k[5]}));draw();analyze();document.getElementById('price').textContent=candles.at(-1).c.toLocaleString('en-US',{maximumFractionDigits:2});document.getElementById('marketstatus').textContent='بيانات '+selectedLabel+' من Binance Spot · إطار '+selectedInterval+' · آخر إغلاق شمعة';}catch(e){candles=[];draw();document.getElementById('price').textContent='غير متاح';document.getElementById('marketstatus').textContent='تعذر جلب '+selectedLabel+' من مصدر Binance؛ قد لا يكون هذا الزوج مدعوماً.';document.getElementById('signalcall').dataset.direction='WAIT';document.getElementById('signalcall').textContent='لا توجد إشارة';document.getElementById('signaldesc').textContent='البيانات غير متاحة؛ تم إيقاف التحليل.';}}
+const preset=document.getElementById('durationPreset'),custom=document.getElementById('durationCustom'),summary=document.getElementById('durationSummary');
+function durationLabel(s){s=Number(s);if(s<60)return s+' ثانية';if(s%3600===0)return (s/3600)+' ساعة';if(s%60===0)return (s/60)+' دقيقة';return s+' ثانية'}
+preset.addEventListener('change',()=>{custom.value=preset.value;summary.textContent='المدة المختارة: '+durationLabel(preset.value)});
+custom.addEventListener('input',()=>{let n=Number(custom.value);if(n>=3&&n<=86400){preset.value=[...preset.options].some(o=>Number(o.value)===n)?String(n):'';summary.textContent='المدة المختارة: '+durationLabel(n)}else{summary.textContent='أدخل مدة بين 3 و 86400 ثانية';}});
+
+
+function avg(a){return a.reduce((x,y)=>x+y,0)/a.length}
+function ema(a,n){let k=2/(n+1),v=a.slice(0,n).reduce((x,y)=>x+y,0)/n;for(let i=n;i<a.length;i++)v=a[i]*k+v*(1-k);return v}
+function rsi(a,n=14){let up=0,dn=0;for(let i=a.length-n;i<a.length;i++){let d=a[i]-a[i-1];if(d>0)up+=d;else dn-=d}if(dn===0)return 100;return 100-100/(1+(up/n)/(dn/n))}
+function engineVote(name,dir,detail){return {name,dir,detail}}
+function analyze(){if(candles.length<55)return;let c=candles,cl=c.map(x=>x.c),last=c.at(-1),prev=c.at(-2),votes=[];
+let e20=ema(cl,20),e50=ema(cl,50),rv=rsi(cl),fast=ema(cl,12),slow=ema(cl,26);
+let macdSeries=[];for(let i=35;i<cl.length;i++)macdSeries.push(ema(cl.slice(0,i+1),12)-ema(cl.slice(0,i+1),26));let sig=ema(macdSeries,9),macd=fast-slow;
+let mid=avg(cl.slice(-20)),sd=Math.sqrt(avg(cl.slice(-20).map(x=>(x-mid)**2))),upper=mid+2*sd,lower=mid-2*sd;
+let vavg=avg(c.slice(-21,-1).map(x=>x.v)),vwap= c.slice(-20).reduce((s,x)=>s+x.c*x.v,0)/(c.slice(-20).reduce((s,x)=>s+x.v,0)||1);
+let hi=Math.max(...c.slice(-21,-1).map(x=>x.h)),lo=Math.min(...c.slice(-21,-1).map(x=>x.l));
+let roc=(cl.at(-1)/cl.at(-11)-1)*100,atr=avg(c.slice(-14).map(x=>x.h-x.l))/last.c*100;
+let body=last.c-last.o,range=Math.max(.0000001,last.h-last.l),structureUp=c.at(-1).h>c.at(-6).h&&c.at(-1).l>c.at(-6).l,structureDn=c.at(-1).h<c.at(-6).h&&c.at(-1).l<c.at(-6).l;
+const add=(n,d,t)=>votes.push(engineVote(n,d,t));
+add('الاتجاه EMA',e20>e50&&last.c>e20?'BUY':e20<e50&&last.c<e20?'SELL':'WAIT',`EMA20 ${e20.toPrecision(6)} · EMA50 ${e50.toPrecision(6)}`);
+add('RSI',rv>52&&rv<70?'BUY':rv<48&&rv>30?'SELL':'WAIT',`RSI ${rv.toFixed(1)}`);
+add('MACD',macd>sig?'BUY':macd<sig?'SELL':'WAIT',`MACD ${macd.toPrecision(5)}`);
+add('Bollinger',last.c>mid&&last.c<upper?'BUY':last.c<mid&&last.c>lower?'SELL':'WAIT',`النطاق العلوي ${upper.toPrecision(5)}`);
+add('حجم التداول',last.v>vavg*1.15&&last.c>last.o?'BUY':last.v>vavg*1.15&&last.c<last.o?'SELL':'WAIT',`الحجم مقارنة بمتوسط 20 شمعة`);
+add('الاختراق',last.c>hi?'BUY':last.c<lo?'SELL':'WAIT','مقارنة بأعلى/أدنى 20 شمعة سابقة');
+add('الشموع',body/range>.55&&last.c>last.o?'BUY':body/range>.55&&last.c<last.o?'SELL':'WAIT','قوة جسم الشمعة الأخيرة');
+add('الدعم والمقاومة',last.c>mid&&last.c<hi?'BUY':last.c<mid&&last.c>lo?'SELL':'WAIT','قراءة نطاق آخر 20 شمعة');
+add('الزخم ROC',roc>.15?'BUY':roc<-.15?'SELL':'WAIT',`ROC ${roc.toFixed(2)}%`);
+add('تقلبات ATR',atr<1.8?'WAIT': 'WAIT',`مدى الحركة التقريبي ${atr.toFixed(2)}% · فلتر مخاطر`);
+add('VWAP تقريبي',last.c>vwap?'BUY':last.c<vwap?'SELL':'WAIT',`متوسط مرجح بحجم الشموع ${vwap.toPrecision(6)}`);
+add('هيكل السوق',structureUp?'BUY':structureDn?'SELL':'WAIT','مقارنة قمم وقيعان قصيرة المدى');
+let buys=votes.filter(x=>x.dir==='BUY').length,sells=votes.filter(x=>x.dir==='SELL').length,neutral=12-buys-sells;
+document.querySelectorAll('#enginegrid .engine').forEach((el,i)=>{let v=votes[i];el.querySelector('small').textContent=(v.dir==='BUY'?'شراء':v.dir==='SELL'?'بيع':'محايد')+' · '+v.detail;el.querySelector('small').style.color=v.dir==='BUY'?'#00ed91':v.dir==='SELL'?'#ff5968':'#a7bac3';el.title=v.detail});
+document.getElementById('agreecount').textContent=Math.max(buys,sells)+' / 12';
+let call=document.getElementById('signalcall'),desc=document.getElementById('signaldesc'),bar=document.getElementById('signalbar');
+const requiredVotes=Number(document.getElementById('minVotes')?.value||6);
+if(emergencyPaused){call.dataset.direction='WAIT';call.textContent='متوقف يدوياً';call.style.color='#ffbf35';desc.textContent='الإيقاف المحلي مفعل.'}
+else if(atr>1.8){call.dataset.direction='WAIT';call.textContent='توقف بسبب التقلب';call.style.color='#ffbf35';desc.textContent='فلتر التقلبات يمنع إصدار إشارة حالياً.'}
+else if(buys>=requiredVotes&&buys>sells){call.dataset.direction='BUY';call.textContent=activePlatform()==='mt5'?'شراء BUY':'CALL — صعود';call.style.color='#00ed91';desc.textContent=`اتفاق ${buys} من 12 محركاً (المطلوب ${requiredVotes}) · ليست ضماناً للربح.`}
+else if(sells>=requiredVotes&&sells>buys){call.dataset.direction='SELL';call.textContent=activePlatform()==='mt5'?'بيع SELL':'PUT — هبوط';call.style.color='#ff5968';desc.textContent=`اتفاق ${sells} من 12 محركاً (المطلوب ${requiredVotes}) · ليست ضماناً للربح.`}
+else{call.dataset.direction='WAIT';call.textContent='لا توجد إشارة';call.style.color='#a7bac3';desc.textContent=`شراء ${buys} · بيع ${sells} · محايد ${neutral}. الاتفاق غير كافٍ؛ المطلوب ${requiredVotes}.` }
+bar.style.width=(Math.max(buys,sells)/12*100)+'%';
+document.getElementById('agreehint').textContent=`شراء ${buys} · بيع ${sells} · محايد ${neutral}`;
+document.getElementById('reason1').textContent='✓ تم تحليل '+candles.length+' شمعة';
+document.getElementById('reason2').textContent=`✓ EMA20 ${e20>e50?'أعلى':'أدنى'} من EMA50 · RSI ${rv.toFixed(1)}`;
+document.getElementById('marketRegime').textContent='حالة السوق التقريبية: '+(atr>1.8?'تقلب مرتفع':Math.abs(roc)<.15?'حركة جانبية/زخم ضعيف':Math.abs(roc)>.8?'زخم مرتفع':'اتجاه متوسط')+' · ATR '+atr.toFixed(2)+'%';
+document.getElementById('reason3').textContent=atr>1.8?'⚠️ تقلب مرتفع: تم حجب الإشارة':'⚠️ يلزم التحقق من الإشارة على بيانات المنصة نفسها';
+}
+
+load();setInterval(load,30000);
+</script></body></html>
